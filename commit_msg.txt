@@ -1,6 +1,3 @@
 updated class version of codes for loops and functions basics
 
--   py-files/isinstance_check.py
--   py-files/array_arithmetic.py
--   py-files/csv_import_function.py
--   py-files/list2numpy.py
+-   py-files/api_prog_basics.py
