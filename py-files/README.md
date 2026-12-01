@@ -24,7 +24,11 @@
     -   importing a csv file: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/csv_import_function.py)
     -   converting a list to numpy array: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/list2numpy.py)
     -   array arithmetic: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/array_arithmetic.py)
--   Lesson 10: API Basics (Alpaca): click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/api_prog_basics.py)
+-   Lesson 10: API Basics (Alpaca): click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/api_python_basics.py)
+    -   creating a market buy order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_market_buy.py)
+    -   creating a market sell order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_market_sell.py)
+    -   creating a limit buy order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_limit_buy.py)
+    -   creating a limit sell order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_limit_sell.py)
 
 
 
