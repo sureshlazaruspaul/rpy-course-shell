@@ -1,7 +1,4 @@
 updated class version of codes for loops and functions basics
 
--   py-files/api_prog_basics.py
--   py-files/create_market_buy.py
--   py-files/create_market_sell.py
--   py-files/create_limit_buy.py
--   py-files/create_limit_sell.py
+-   py-files/order_notification_app.py
+-   py-files/notification_app.py

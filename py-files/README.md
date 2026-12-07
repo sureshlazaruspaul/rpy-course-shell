@@ -29,6 +29,8 @@
     -   creating a market sell order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_market_sell.py)
     -   creating a limit buy order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_limit_buy.py)
     -   creating a limit sell order: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/create_limit_sell.py)
-
+-   Lesson 11: Notification Basics:
+    -   creating a notification: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/notification_app.py)
+    -   creating an order notification: click [here](https://github.com/sureshlazaruspaul/rpy-course-shell/raw/refs/heads/main/py-files/order_notification_app.py)
 
 
