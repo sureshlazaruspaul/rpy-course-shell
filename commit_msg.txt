@@ -1,4 +1,25 @@
-updated class version of codes for loops and functions basics
+updated all python files
 
--   py-files/order_notification_app.py
--   py-files/notification_app.py
+-	1.numpy_prog.py
+-	2.csv_import.py
+-	2.json_import.py
+-	3.dates_basics.py
+-	4.sorting_basics.py
+-	5.aggregation_basics.py
+-	5.operations_by_group.py
+-	6.write_logs.py
+-	7.type_annotation.py
+-	8.for_loops_basics.py
+-	8.if_loops_basics.py
+-	9.functions_basics.py
+-	10.array_arithmetic.py
+-	10.csv_import_function.py
+-	10.isinstance_check.py
+-	10.list2numpy.py
+-	11.api_python_basics.py
+-	11.create_limit_buy.py
+-	11.create_limit_sell.py
+-	11.create_market_buy.py
+-	11.create_market_sell.py
+-	12.notification_app.py
+-	12.order_notification_app.py
